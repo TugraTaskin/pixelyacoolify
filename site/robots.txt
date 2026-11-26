@@ -1,0 +1,23 @@
+# robots.txt – pixelyareklam.com
+
+User-agent: *
+Allow: /
+Disallow: /tesekkurler
+
+# Yapay zekâ arama ve asistan botları: sitenin yapay zekâ cevaplarında kaynak
+# gösterilebilmesi için açıkça izin veriliyor. Bir bot kendi adını taşıyan grubu
+# bulduğunda "*" grubunu okumaz; bu yüzden kısıtlama burada da tekrarlanıyor.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: Claude-User
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /tesekkurler
+
+Sitemap: https://pixelyareklam.com/sitemap.xml
