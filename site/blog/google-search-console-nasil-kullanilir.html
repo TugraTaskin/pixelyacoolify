@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Consent Mode v2: onay verilene kadar reklam çerezleri kapalı (bkz. seo.js) -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', wait_for_update: 500});
+      try { if (localStorage.getItem('pixelya_cerez_tercihi') === 'kabul') gtag('consent', 'update', {ad_storage: 'granted', ad_user_data: 'granted', ad_personalization: 'granted', analytics_storage: 'granted'}); } catch (e) {}
+    </script>
+    <!-- Google tag (gtag.js) - Google Ads AW-18469853881 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18469853881"></script>
+    <script>
+      gtag('js', new Date());
+      gtag('config', 'AW-18469853881');
+    </script>
+    <title>Google Search Console Nasıl Kullanılır? Yeni Başlayanlar İçin Rehber | Pixelya</title>
+    <meta name="description" content="Google Search Console nedir, nasıl kurulur, hangi raporlara bakılır? Performans, sayfa dizine ekleme, URL denetimi, site haritası, yapay zekâ performans raporu ve aylık kontrol listesi.">
+    <link rel="canonical" href="https://pixelyareklam.com/blog/google-search-console-nasil-kullanilir">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="Pixelya Reklam">
+    <meta property="og:title" content="Google Search Console Nasıl Kullanılır? Yeni Başlayanlar İçin Rehber | Pixelya">
+    <meta property="og:description" content="Google Search Console nedir, nasıl kurulur, hangi raporlara bakılır? Performans, sayfa dizine ekleme, URL denetimi, site haritası, yapay zekâ performans raporu ve aylık kontrol listesi.">
+    <meta property="og:url" content="https://pixelyareklam.com/blog/google-search-console-nasil-kullanilir">
+    <meta property="og:image" content="https://pixelyareklam.com/assets/og-pixelya.jpg">
+    <meta property="og:image:secure_url" content="https://pixelyareklam.com/assets/og-pixelya.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Pixelya: Antalya'nın dijital ajansı. SEO, Google Ads, sosyal medya ve web tasarım.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://pixelyareklam.com/assets/og-pixelya.jpg">
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" href="/assets/favicon.png">
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+    <meta name="theme-color" content="#08080a">
+    <link rel="preload" href="/assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/styles.css">
+    <link rel="stylesheet" href="/seo.css">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://pixelyareklam.com/#organization",
+      "name": "Pixelya Reklam",
+      "alternateName": [
+        "Pixelya",
+        "Pixelya Reklam Ajansı",
+        "Pixelya Dijital Ajans"
+      ],
+      "url": "https://pixelyareklam.com/",
+      "logo": "https://pixelyareklam.com/assets/favicon.png",
+      "email": "info@pixelya.com.tr",
+      "telephone": "+90-540-024-21-07",
+      "sameAs": [
+        "https://www.youtube.com/channel/UC5YON5eLBt2QIRYkOHUnt9A"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://pixelyareklam.com/#localbusiness",
+      "name": "Pixelya Reklam",
+      "description": "Antalya merkezli dijital pazarlama ajansı: SEO, Google Ads, sosyal medya yönetimi, web tasarım, içerik üretimi, e-ticaret danışmanlığı, CRM ve otomasyon.",
+      "url": "https://pixelyareklam.com/",
+      "parentOrganization": {
+        "@id": "https://pixelyareklam.com/#organization"
+      },
+      "image": "https://pixelyareklam.com/assets/favicon.png",
+      "telephone": "+90-540-024-21-07",
+      "email": "info@pixelya.com.tr",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Habibler Mah.",
+        "addressLocality": "Kepez",
+        "addressRegion": "Antalya",
+        "addressCountry": "TR"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Antalya"
+        },
+        {
+          "@type": "Country",
+          "name": "Türkiye"
+        }
+      ],
+      "knowsAbout": [
+        "SEO",
+        "Yerel SEO",
+        "Google Ads",
+        "Sosyal medya yönetimi",
+        "Meta reklamları",
+        "Web tasarım",
+        "İçerik üretimi",
+        "E-ticaret",
+        "Yapay zekâ arama optimizasyonu (GEO)"
+      ],
+      "sameAs": [
+        "https://www.youtube.com/channel/UC5YON5eLBt2QIRYkOHUnt9A"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pixelyareklam.com/#website",
+      "url": "https://pixelyareklam.com/",
+      "name": "Pixelya Reklam",
+      "inLanguage": "tr-TR",
+      "publisher": {
+        "@id": "https://pixelyareklam.com/#organization"
+      }
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "@id": "https://pixelyareklam.com/blog/google-search-console-nasil-kullanilir#article",
+  "headline": "Google Search Console Nasıl Kullanılır? Yeni Başlayanlar İçin Rehber",
+  "description": "Google Search Console nedir, nasıl kurulur, hangi raporlara bakılır? Performans, sayfa dizine ekleme, URL denetimi, site haritası, yapay zekâ performans raporu ve aylık kontrol listesi.",
+  "url": "https://pixelyareklam.com/blog/google-search-console-nasil-kullanilir",
+  "mainEntityOfPage": "https://pixelyareklam.com/blog/google-search-console-nasil-kullanilir",
+  "datePublished": "2026-11-27",
+  "dateModified": "2026-11-27",
+  "inLanguage": "tr-TR",
+  "image": "https://pixelyareklam.com/assets/og-pixelya.jpg",
+  "author": {
+    "@type": "Person",
+    "@id": "https://pixelyareklam.com/yazar/tugra-taskin#person",
+    "name": "Tuğra Taşkın",
+    "url": "https://pixelyareklam.com/yazar/tugra-taskin",
+    "worksFor": {
+      "@id": "https://pixelyareklam.com/#organization"
+    }
+  },
+  "publisher": {
+    "@id": "https://pixelyareklam.com/#organization"
+  }
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Ana Sayfa",
+      "item": "https://pixelyareklam.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://pixelyareklam.com/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Google Search Console Nasıl Kullanılır? Yeni Başlayanlar İçin Rehber",
+      "item": "https://pixelyareklam.com/blog/google-search-console-nasil-kullanilir"
+    }
+  ]
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Google Search Console ücretli mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Google Search Console tamamen ücretsizdir; sadece sitenin sahibi olduğunuzu doğrulamanız gerekir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Search Console ile Google Analytics arasındaki fark nedir?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Search Console sitenizin Google arama sonuçlarındaki görünümünü (gösterim, tıklama, sıralama, dizine ekleme) gösterir. Google Analytics ise sitenize gelen ziyaretçilerin sitede ne yaptığını gösterir. İkisi birlikte kullanılmalıdır."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Sayfam neden Google'da çıkmıyor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "URL denetimi aracına sayfa adresini yazarak dizinde olup olmadığını görebilirsiniz. Dizinde değilse Sayfa dizine ekleme raporu nedeni gösterir: henüz taranmamış, içerik zayıf bulunmuş, noindex etiketi veya yönlendirme olabilir."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Dizine eklenmesini iste düğmesi sıralamayı yükseltir mi?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hayır. Sadece Google'ın sayfayı daha erken taramasını sağlayabilir. Sıralama içeriğin kalitesine, sayfanın konuyla uyumuna ve sitenin genel güvenilirliğine bağlıdır."
+      }
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="/" class="logo" style="color: inherit; text-decoration: none;" aria-label="Pixelya Reklam ana sayfa">
+            <span class="logo-icon">P</span>ixelya
+        </a>
+        <nav class="nav-links" id="site-nav" aria-label="Ana menü">
+            <a href="/">Ana Sayfa</a>
+            <div class="nav-dd">
+                <a href="/hizmetler/" class="nav-dd-toggle" aria-haspopup="true" aria-expanded="false">Hizmetler <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a>
+                <div class="nav-dd-panel">
+                    <div class="nav-dd-col">
+                        <span class="nav-dd-h">Hizmetler</span>
+                        <a href="/hizmetler/antalya-seo-ajansi"><b>SEO ve GEO</b><small>Google ve yapay zekâ aramalarında üst sıralar</small></a>
+                        <a href="/hizmetler/antalya-google-ads-ajansi"><b>Google Ads</b><small>Arama, Haritalar ve YouTube reklamları</small></a>
+                        <a href="/hizmetler/antalya-sosyal-medya-ajansi"><b>Sosyal Medya</b><small>Instagram ve Facebook yönetimi, reklam</small></a>
+                        <a href="/hizmetler/antalya-web-tasarim"><b>Web Tasarım</b><small>Hızlı, dönüşüm odaklı siteler</small></a>
+                        <a href="/hizmetler/e-ticaret-danismanligi"><b>E-ticaret</b><small>ikas kurulumu ve büyüme</small></a>
+                        <a href="/hizmetler/icerik-uretimi"><b>İçerik Üretimi</b><small>Video, fotoğraf ve metin</small></a>
+                        <a href="/hizmetler/yazilim-otomasyon-crm"><b>Yazılım ve CRM</b><small>CRM, otomasyon, yapay zekâ</small></a>
+                    </div>
+                    <div class="nav-dd-col">
+                        <span class="nav-dd-h">Sektörler</span>
+                        <a href="/sektorler/otel-turizm-dijital-pazarlama">Otel ve Turizm</a>
+                        <a href="/sektorler/saglik-klinik-dijital-pazarlama">Sağlık ve Klinikler</a>
+                        <a href="/sektorler/e-ticaret-dijital-pazarlama">E-ticaret Markaları</a>
+                        <span class="nav-dd-h nav-dd-h2">Bölgeler</span>
+                        <a href="/bolgeler/muratpasa-dijital-pazarlama">Muratpaşa</a>
+                        <a href="/bolgeler/konyaalti-dijital-pazarlama">Konyaaltı</a>
+                        <a href="/bolgeler/kepez-dijital-pazarlama">Kepez</a>
+                        <a href="/bolgeler/alanya-dijital-pazarlama">Alanya</a>
+                        <a href="/bolgeler/manavgat-dijital-pazarlama">Manavgat ve Side</a>
+                    </div>
+                    <a href="/hizmetler/" class="nav-dd-all">Tüm hizmetleri gör →</a>
+                </div>
+            </div>
+            <a href="/portfoy">Portföy</a>
+            <a href="/blog/" class="active">Blog</a>
+            <a href="/hakkimizda">Hakkımızda</a>
+            <a href="/iletisim">İletişim</a>
+            <a href="/en/" class="lang-switch" hreflang="en" lang="en" aria-label="English"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg> EN</a>
+            <a href="/iletisim" class="btn-cyan">Teklif Al</a>
+        </nav>
+        <button type="button" class="mobile-menu-btn" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-nav">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="section page-section">
+            <div class="page-container">
+                <nav class="breadcrumb" aria-label="Sayfa konumu"><ol><li><a href="/">Ana Sayfa</a></li><li><a href="/blog/">Blog</a></li><li aria-current="page">Google Search Console Nasıl Kullanılır? Yeni Başlayanlar İçin Rehber</li></ol></nav>
+                <div class="badge"><span class="dot"></span> Blog · SEO</div>
+                <h1 class="page-title">Google Search Console nasıl kullanılır? <span class="text-cyan">Yeni başlayanlar için rehber</span></h1>
+                <p class="post-meta"><span><a href="/yazar/tugra-taskin" rel="author">Tuğra Taşkın</a></span><span>Yayın: <time datetime="2026-11-27">27 Kasım 2026</time></span><span>7 dk okuma</span></p>
+                <div class="prose">
+<p class="lead">Google Search Console, sitenizin Google aramalarında nasıl göründüğünü gösteren ücretsiz bir araçtır. Hangi aramalarda çıktığınızı, kaç kişinin tıkladığını, hangi sayfaların Google'da yer aldığını ve hangilerinde sorun olduğunu buradan görürsünüz. Google Analytics sitenize gelen ziyaretçinin sitede ne yaptığını gösterirken, Search Console ziyaretçi gelmeden önceki aşamayı, yani arama sonuçlarını gösterir.</p>
+
+<h2>1. Kurulum</h2>
+<ol>
+<li><strong>search.google.com/search-console</strong> adresine Google hesabınızla girin.</li>
+<li><strong>Mülk ekle</strong> deyin. İki seçenek vardır:
+<ul>
+<li><strong>Alan adı mülkü:</strong> Tüm alt alan adlarını ve http/https sürümlerini kapsar. Alan adınızın DNS ayarlarına bir TXT kaydı eklemeniz gerekir. Önerilen yöntem budur.</li>
+<li><strong>URL ön eki mülkü:</strong> Sadece yazdığınız adresi kapsar. HTML dosyası, meta etiketi veya Google Analytics ile doğrulanabilir.</li>
+</ul></li>
+<li>Doğrulama tamamlandıktan sonra verilerin görünmesi birkaç gün sürebilir.</li>
+</ol>
+
+<h2>2. Site haritasını gönderin</h2>
+<p>Sol menüdeki <strong>Site haritaları</strong> bölümüne sitenizin site haritası adresini (genellikle <code>/sitemap.xml</code>) yazıp gönderin. Site haritası, Google'a hangi sayfaların var olduğunu ve ne zaman güncellendiğini söyler. Durumun "Başarılı" olduğunu ve bulunan sayfa sayısının sitenizdeki sayfa sayısıyla uyumlu olduğunu kontrol edin.</p>
+
+<h2>3. Performans raporu: en çok bakacağınız yer</h2>
+<p><strong>Performans → Arama sonuçları</strong> raporunda dört ana ölçüm vardır:</p>
+<table>
+<thead><tr><th>Ölçüm</th><th>Anlamı</th></tr></thead>
+<tbody>
+<tr><td>Toplam tıklama</td><td>Arama sonucunda sitenize tıklanma sayısı</td></tr>
+<tr><td>Toplam gösterim</td><td>Sitenizin arama sonuçlarında görüntülenme sayısı</td></tr>
+<tr><td>Ortalama TO (tıklama oranı)</td><td>Gösterimlerin yüzde kaçının tıklamaya döndüğü</td></tr>
+<tr><td>Ortalama konum</td><td>Arama sonuçlarındaki ortalama sıranız</td></tr>
+</tbody>
+</table>
+<p>Tablonun altındaki sekmelerden <strong>Sorgular</strong> (insanların ne aradığı), <strong>Sayfalar</strong>, <strong>Ülkeler</strong> ve <strong>Cihazlar</strong> kırılımlarına bakabilirsiniz.</p>
+<h3>Performans raporundan çıkarılabilecek 3 pratik fırsat</h3>
+<ul>
+<li><strong>Gösterimi yüksek, tıklama oranı düşük sayfalar:</strong> Başlık ve açıklama metni ilgi çekmiyor olabilir. Bunları yeniden yazmak, sıralama değişmeden tıklamayı artırabilir.</li>
+<li><strong>Ortalama konumu 8 ile 20 arasında olan sorgular:</strong> İlk sayfanın sonu ve ikinci sayfa. Bu sorgular için sayfayı güçlendirmek en hızlı kazanç getiren işlerdendir.</li>
+<li><strong>Beklemediğiniz sorgular:</strong> Müşterilerin sizi hangi kelimelerle aradığını gösterir; yeni içerik ve sayfa fikirleri buradan çıkar. <a href="/blog/anahtar-kelime-arastirmasi-nasil-yapilir">Anahtar kelime araştırması rehberi</a>.</li>
+</ul>
+
+<h2>4. Yapay zekâ performans raporu</h2>
+<p>Search Console'a 2026'da Google'ın yapay zekâ özelliklerindeki (AI Bakışı ve AI Modu) görünürlüğünüzü ayrı gösteren bir rapor eklendi. Performans bölümünün altında yer alan bu rapor, sayfalarınızın yapay zekâ cevaplarında kaç kez gösterildiğini sayfa, ülke, cihaz ve tarih kırılımıyla gösterir. Aynı dönemde sitenizin bu özelliklerde yer alıp almayacağını belirleyen bir ayar da geldi. Ayrıntıları <a href="/blog/search-console-yapay-zeka-ayari">Search Console yapay zekâ ayarı yazımızda</a> anlattık.</p>
+
+<h2>5. Sayfa dizine ekleme raporu</h2>
+<p><strong>Dizine ekleme → Sayfalar</strong> raporu, Google'ın sitenizdeki hangi sayfaları dizine eklediğini ve hangilerini neden eklemediğini gösterir. Sık görülen nedenler:</p>
+<ul>
+<li><strong>Tarandı, şu anda dizine eklenmedi:</strong> Google sayfayı gördü ama eklemeye değer bulmadı. İçerik zayıf veya başka sayfalara çok benziyor olabilir.</li>
+<li><strong>Keşfedildi, şu anda dizine eklenmedi:</strong> Google sayfanın varlığını biliyor ama henüz taramadı. Yeni sitelerde normaldir; iç linklerle sayfayı güçlendirmek yardımcı olur.</li>
+<li><strong>Yönlendirmeli sayfa / Alternatif sayfa (uygun standart etiketle):</strong> Genellikle sorun değildir; eski adreslerin yeni adreslere yönlendiğini gösterir.</li>
+<li><strong>Bulunamadı (404):</strong> Silinmiş sayfalar. Önemli bir sayfaysa doğru adrese 301 yönlendirmesi yapılmalı. <a href="/blog/site-yenilerken-seo-kaybi-301-yonlendirme">301 yönlendirme rehberi</a>.</li>
+</ul>
+<p>Her sayfanın dizine eklenmesi gerekmez; teşekkür sayfası, gizlilik metinleri gibi sayfaların dışarıda kalması normaldir. Önemli olan, hizmet ve blog sayfalarınızın dizinde olmasıdır.</p>
+
+<h2>6. URL denetimi</h2>
+<p>Üstteki arama kutusuna sitenizdeki bir sayfanın adresini yazdığınızda, o sayfanın Google'da olup olmadığını, en son ne zaman tarandığını ve mobil uyumluluk ile yapılandırılmış veri durumunu görürsünüz. Yeni yayınladığınız veya güncellediğiniz önemli bir sayfa için <strong>Dizine eklenmesini iste</strong> düğmesini kullanabilirsiniz. Bu düğmenin günlük bir kotası vardır; her sayfa için kullanmak yerine önemli sayfalara saklayın.</p>
+
+<h2>7. Deneyim ve geliştirmeler</h2>
+<ul>
+<li><strong>Core Web Vitals:</strong> Sayfalarınızın gerçek kullanıcılardaki hız ve kararlılık ölçümleri. <a href="/blog/core-web-vitals-site-hizi-rehberi">Site hızı rehberi</a>.</li>
+<li><strong>HTTPS:</strong> Sayfalarınızın güvenli bağlantıyla sunulup sunulmadığı.</li>
+<li><strong>Geliştirmeler:</strong> SSS, içerik haritası (breadcrumb) gibi yapılandırılmış verilerdeki hatalar. <a href="/blog/yapilandirilmis-veri-schema-nedir">Yapılandırılmış veri nedir?</a></li>
+<li><strong>Güvenlik ve Manuel İşlemler:</strong> Burada bir uyarı varsa öncelikle ilgilenilmesi gerekir.</li>
+</ul>
+
+<h2>Aylık 15 dakikalık kontrol listesi</h2>
+<ol>
+<li>Performans raporunda son 28 günü bir önceki dönemle karşılaştırın.</li>
+<li>Tıklaması en çok düşen 5 sayfayı ve sorguyu not edin.</li>
+<li>Sayfa dizine ekleme raporunda yeni bir hata türü var mı bakın.</li>
+<li>Site haritası durumunun "Başarılı" olduğunu kontrol edin.</li>
+<li>Güvenlik ve Manuel İşlemler bölümünün temiz olduğunu doğrulayın.</li>
+<li>Yeni yayınladığınız önemli sayfaları URL denetiminden kontrol edin.</li>
+</ol>
+<p>Teknik tarafta daha kapsamlı bir kontrol için <a href="/blog/teknik-seo-kontrol-listesi">teknik SEO kontrol listemize</a> bakabilirsiniz.</p>
+                </div>
+                <div class="page-faq" id="sss">
+                    <h2>Sıkça Sorulan Sorular</h2>
+                    <div class="faq-container">
+                        <div class="faq-item">
+                            <div class="faq-question"><h3>Google Search Console ücretli mi?</h3><span class="faq-icon">+</span></div>
+                            <div class="faq-answer"><p>Hayır. Google Search Console tamamen ücretsizdir; sadece sitenin sahibi olduğunuzu doğrulamanız gerekir.</p></div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question"><h3>Search Console ile Google Analytics arasındaki fark nedir?</h3><span class="faq-icon">+</span></div>
+                            <div class="faq-answer"><p>Search Console sitenizin Google arama sonuçlarındaki görünümünü (gösterim, tıklama, sıralama, dizine ekleme) gösterir. Google Analytics ise sitenize gelen ziyaretçilerin sitede ne yaptığını gösterir. İkisi birlikte kullanılmalıdır.</p></div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question"><h3>Sayfam neden Google'da çıkmıyor?</h3><span class="faq-icon">+</span></div>
+                            <div class="faq-answer"><p>URL denetimi aracına sayfa adresini yazarak dizinde olup olmadığını görebilirsiniz. Dizinde değilse Sayfa dizine ekleme raporu nedeni gösterir: henüz taranmamış, içerik zayıf bulunmuş, noindex etiketi veya yönlendirme olabilir.</p></div>
+                        </div>
+                        <div class="faq-item">
+                            <div class="faq-question"><h3>Dizine eklenmesini iste düğmesi sıralamayı yükseltir mi?</h3><span class="faq-icon">+</span></div>
+                            <div class="faq-answer"><p>Hayır. Sadece Google'ın sayfayı daha erken taramasını sağlayabilir. Sıralama içeriğin kalitesine, sayfanın konuyla uyumuna ve sitenin genel güvenilirliğine bağlıdır.</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="page-cta">
+                    <h2>Search Console verilerinizi birlikte yorumlayalım</h2>
+                    <p>Search Console hesabınızı inceleyip en hızlı kazanç getirecek sayfaları, düşük tıklama oranlı başlıkları ve dizine ekleme sorunlarını gösterelim.</p>
+                    <div class="hero-buttons">
+                        <a href="/iletisim" class="btn-cyan">Ücretsiz teklif al <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+                        <a href="https://wa.me/905400242107" target="_blank" rel="noopener" class="btn-outline">WhatsApp'tan yazın</a>
+                    </div>
+                </div>
+                <div class="related-services">
+                    <h2>Bu konuda destek alın</h2>
+                    <div class="related-grid">
+                        <a href="/hizmetler/antalya-seo-ajansi">SEO ve GEO hizmetimizi inceleyin</a>
+                    </div>
+                </div>
+                <div class="related-posts">
+                    <h2>Diğer yazılar</h2>
+                    <div class="post-grid">
+                        <a href="/blog/google-ads-konum-hedefleme" class="post-card">
+                            <span class="post-card-date">27 Kasım 2026</span>
+                            <span class="post-card-title">Google Ads Konum Hedefleme: Antalya'da Doğru Bölge Nasıl Seçilir?</span>
+                            <span class="post-card-desc">İlçe ve yarıçap seçimi, Varlık ile Varlık veya ilgi farkı ve Antalya için örnek ayarlar.</span>
+                        </a>
+                        <a href="/blog/yilbasi-kampanyasi-reklam-rehberi" class="post-card">
+                            <span class="post-card-date">27 Kasım 2026</span>
+                            <span class="post-card-title">Yılbaşı Kampanyası İçin Reklam Rehberi: Aralık Ayı Planı</span>
+                            <span class="post-card-desc">Aralık takvimi, hediye aramaları, kargo son tarihi ve yılbaşı gecesi kampanyaları için plan.</span>
+                        </a>
+                        <a href="/blog/2027-dijital-pazarlama-plani-nasil-hazirlanir" class="post-card">
+                            <span class="post-card-date">27 Kasım 2026</span>
+                            <span class="post-card-title">2027 Dijital Pazarlama Planı Nasıl Hazırlanır? Küçük İşletmeler İçin Şablon</span>
+                            <span class="post-card-desc">2026'yı değerlendirmekten bütçe dağılımına ve aylık takvime kadar adım adım plan şablonu.</span>
+                        </a>
+                        <a href="/blog/chatgpt-ve-yapay-zeka-aramalarinda-gorunurluk" class="post-card">
+                            <span class="post-card-date">10 Ekim 2026</span>
+                            <span class="post-card-title">ChatGPT ve Yapay Zekâ Aramalarında İşletmeniz Nasıl Önerilir? GEO Rehberi</span>
+                            <span class="post-card-desc">GEO nedir, ChatGPT, Perplexity ve Google AI Overviews'ta görünmek için neler yapılmalı?</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="logo" style="margin-bottom: 1.5rem;">
+                        <span class="logo-icon">P</span>ixelya
+                    </div>
+                    <p>Pixelya, Antalya merkezli bir dijital pazarlama ve reklam ajansıdır. SEO, GEO, Google Ads, sosyal medya ve web tasarımı tek ekipte yönetiyoruz.</p>
+                    <div class="social-links"><a href="https://www.youtube.com/channel/UC5YON5eLBt2QIRYkOHUnt9A" target="_blank" rel="noopener" aria-label="Pixelya Reklam YouTube kanalı"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.5 6.4a2.8 2.8 0 0 0-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.6 2.8 2.8 0 0 0 2 2c1.7.4 8.5.4 8.5.4s6.8 0 8.5-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.6z"/><path d="m10 15 5-3-5-3z"/></svg></a></div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Menü</h4>
+                    <ul>
+                        <li><a href="/hakkimizda">Hakkımızda</a></li>
+                        <li><a href="/portfoy">Portföy</a></li>
+                        <li><a href="/blog/">Blog</a></li>
+                        <li><a href="/iletisim">İletişim</a></li>
+                    </ul>
+                    <h4 class="footer-sub">Bölgeler</h4>
+                    <ul>
+                        <li><a href="/bolgeler/muratpasa-dijital-pazarlama">Muratpaşa</a></li>
+                        <li><a href="/bolgeler/konyaalti-dijital-pazarlama">Konyaaltı</a></li>
+                        <li><a href="/bolgeler/kepez-dijital-pazarlama">Kepez</a></li>
+                        <li><a href="/bolgeler/alanya-dijital-pazarlama">Alanya</a></li>
+                        <li><a href="/bolgeler/manavgat-dijital-pazarlama">Manavgat ve Side</a></li>
+                        <li><a href="/en/" hreflang="en" lang="en">English</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Hizmetler</h4>
+                    <ul>
+                        <li><a href="/hizmetler/antalya-seo-ajansi">SEO Optimizasyonu</a></li>
+                        <li><a href="/hizmetler/antalya-google-ads-ajansi">Google Ads</a></li>
+                        <li><a href="/hizmetler/antalya-sosyal-medya-ajansi">Sosyal Medya Yönetimi</a></li>
+                        <li><a href="/hizmetler/antalya-web-tasarim">Web Tasarım</a></li>
+                        <li><a href="/hizmetler/icerik-uretimi">İçerik Üretimi</a></li>
+                        <li><a href="/hizmetler/e-ticaret-danismanligi">E-ticaret Çözümleri</a></li>
+                        <li><a href="/hizmetler/yazilim-otomasyon-crm">Yazılım, Otomasyon ve CRM</a></li>
+                        <li><a href="/sektorler/otel-turizm-dijital-pazarlama">Otel ve Turizm</a></li>
+                        <li><a href="/sektorler/saglik-klinik-dijital-pazarlama">Sağlık ve Klinikler</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>İletişim</h4>
+                    <ul>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Habibler Mah., Kepez / Antalya
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <a href="https://wa.me/905400242107" target="_blank" rel="noopener">0540 024 21 07</a>
+                        </li>
+                        <li>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            <a href="mailto:info@pixelya.com.tr">info@pixelya.com.tr</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© <span class="js-year">2026</span> Pixelya Reklam Ajansı. Tüm hakları saklıdır.</p>
+                <div class="footer-legal">
+                    <a href="/gizlilik-politikasi">Gizlilik Politikası</a>
+                    <a href="/kvkk-aydinlatma-metni">KVKK Aydınlatma Metni</a>
+                    <a href="/cerez-politikasi">Çerez Politikası</a>
+                    <button type="button" class="cookie-settings-link">Çerez Ayarları</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="/script.js"></script>
+    <script src="/seo.js"></script>
+</body>
+</html>
