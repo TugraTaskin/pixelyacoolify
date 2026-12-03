@@ -45,7 +45,9 @@
 // etiketini (ör. 'AbCdEfGhIjk') aşağıya yazarsanız teşekkür sayfası ayrıca
 // doğrudan dönüşüm etkinliği de gönderir. Boş kalırsa hiçbir şey bozulmaz.
 const GOOGLE_ADS_ID = 'AW-18469853881';
-const GOOGLE_ADS_FORM_LABEL = '';
+const GOOGLE_ADS_FORM_LABEL = 'k1mhCJzz0oMdELm1judE';
+// "WhatsApp / Telefon tıklaması" dönüşüm işleminin etiketi. Boşsa dönüşüm gönderilmez.
+const GOOGLE_ADS_CLICK_LABEL = 'XJG1CKTUsMQdELm1judE';
 
 function trackEvent(name, params) {
     if (typeof gtag === 'function') gtag('event', name, params || {});
@@ -64,8 +66,12 @@ document.addEventListener('click', (e) => {
     const link = e.target.closest && e.target.closest('a[href]');
     if (!link) return;
     const href = link.getAttribute('href') || '';
-    if (href.includes('wa.me/')) trackEvent('whatsapp_click', { link_url: href.split('?')[0] });
-    else if (href.startsWith('tel:')) trackEvent('phone_click', { link_url: href });
+    let kind = null;
+    if (href.includes('wa.me/')) { kind = 'whatsapp'; trackEvent('whatsapp_click', { link_url: href.split('?')[0] }); }
+    else if (href.startsWith('tel:')) { kind = 'phone'; trackEvent('phone_click', { link_url: href }); }
+    if (kind && GOOGLE_ADS_CLICK_LABEL && typeof gtag === 'function') {
+        gtag('event', 'conversion', { send_to: GOOGLE_ADS_ID + '/' + GOOGLE_ADS_CLICK_LABEL, value: 1.0, currency: 'TRY' });
+    }
 });
 
 // WhatsApp Contact Form Handler
